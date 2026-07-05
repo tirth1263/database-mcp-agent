@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "database-mcp-agent"
+version = "1.0.0"
+description = "A conversational GibsonAI database assistant powered by Agno, Nebius, and the GibsonAI MCP server."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "tirth1263" }]
+keywords = ["agno", "mcp", "gibsonai", "database", "agent", "nebius", "llama"]
+dependencies = [
+  "agno>=2.6.0",
+  "mcp>=1.0.0",
+  "openai>=1.50.0",
+  "python-dotenv>=1.0.1",
+  "rich>=13.7.1",
+]
+
+[project.urls]
+Homepage = "https://tirth1263.github.io/database-mcp-agent/"
+Repository = "https://github.com/tirth1263/database-mcp-agent"
+GibsonAI = "https://gibson.ai/"
+Agno = "https://docs.agno.com/"
+
+[project.scripts]
+database-mcp-agent = "database_mcp_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["database_mcp_agent*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

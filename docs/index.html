@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Database MCP Agent is a conversational GibsonAI database assistant powered by Agno, Nebius, and the GibsonAI MCP server."
+    />
+    <title>Database MCP Agent</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Database MCP Agent home">
+        <span class="brand-mark"><i data-lucide="database-zap"></i></span>
+        <span>Database MCP Agent</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#quickstart">Quickstart</a>
+        <a href="https://github.com/tirth1263/database-mcp-agent">GitHub</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Agno + Nebius + GibsonAI MCP</p>
+          <h1>Database MCP Agent</h1>
+          <p class="hero-text">
+            A conversational AI assistant that creates GibsonAI projects, designs schemas,
+            deploys changes, and explores database structure from plain English prompts.
+          </p>
+          <div class="hero-actions" aria-label="Project links">
+            <a class="button primary" href="https://github.com/tirth1263/database-mcp-agent">
+              <i data-lucide="github"></i>
+              <span>View Repository</span>
+            </a>
+            <a class="button secondary" href="#quickstart">
+              <i data-lucide="terminal"></i>
+              <span>Start Building</span>
+            </a>
+          </div>
+        </div>
+        <div class="hero-media" aria-label="AI database assistant visualization">
+          <img
+            src="assets/database-agent-hero.png"
+            alt="AI assistant interface connected to relational database schema nodes"
+          />
+        </div>
+      </section>
+
+      <section class="metrics" aria-label="Project highlights">
+        <div>
+          <strong>Natural language</strong>
+          <span>schema creation and changes</span>
+        </div>
+        <div>
+          <strong>MCP powered</strong>
+          <span>GibsonAI CLI bridge</span>
+        </div>
+        <div>
+          <strong>Nebius hosted</strong>
+          <span>Llama 3.1 70B model</span>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">What it does</p>
+          <h2>Move from prompt to database design faster.</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <i data-lucide="folder-plus"></i>
+            <h3>Create projects</h3>
+            <p>Start new GibsonAI projects from a product idea, app brief, or schema request.</p>
+          </article>
+          <article class="feature-card">
+            <i data-lucide="table-2"></i>
+            <h3>Manage schemas</h3>
+            <p>Define tables, columns, relationships, constraints, indexes, and timestamps.</p>
+          </article>
+          <article class="feature-card">
+            <i data-lucide="rocket"></i>
+            <h3>Deploy changes</h3>
+            <p>Use GibsonAI MCP tools to apply approved database changes to hosted projects.</p>
+          </article>
+          <article class="feature-card">
+            <i data-lucide="search-code"></i>
+            <h3>Query and inspect</h3>
+            <p>Explore schema and data with an assistant that understands database workflows.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section architecture">
+        <div class="section-heading">
+          <p class="eyebrow">Architecture</p>
+          <h2>A focused agent loop for database work.</h2>
+        </div>
+        <div class="flow" aria-label="Architecture flow">
+          <div>
+            <i data-lucide="message-square-text"></i>
+            <span>User prompt</span>
+          </div>
+          <i data-lucide="arrow-right"></i>
+          <div>
+            <i data-lucide="brain-circuit"></i>
+            <span>Agno agent</span>
+          </div>
+          <i data-lucide="arrow-right"></i>
+          <div>
+            <i data-lucide="cpu"></i>
+            <span>Nebius Llama</span>
+          </div>
+          <i data-lucide="arrow-right"></i>
+          <div>
+            <i data-lucide="plug-zap"></i>
+            <span>GibsonAI MCP</span>
+          </div>
+          <i data-lucide="arrow-right"></i>
+          <div>
+            <i data-lucide="database"></i>
+            <span>Hosted database</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="quickstart" class="section quickstart">
+        <div class="section-heading">
+          <p class="eyebrow">Quickstart</p>
+          <h2>Clone, configure, and run the assistant.</h2>
+        </div>
+
+        <div class="steps">
+          <article class="step">
+            <div class="step-title">
+              <span>1</span>
+              <h3>Install dependencies</h3>
+            </div>
+            <pre id="install"><code>git clone https://github.com/tirth1263/database-mcp-agent.git
+cd database-mcp-agent
+uv venv
+.venv\Scripts\activate
+uv pip install -r requirements.txt</code></pre>
+            <button class="icon-button" data-copy="#install" aria-label="Copy install command">
+              <i data-lucide="copy"></i>
+            </button>
+          </article>
+
+          <article class="step">
+            <div class="step-title">
+              <span>2</span>
+              <h3>Connect GibsonAI and Nebius</h3>
+            </div>
+            <pre id="configure"><code>uvx --from gibson-cli@latest gibson auth login
+copy .env.example .env
+
+# Edit .env and set:
+NEBIUS_API_KEY="your_nebius_api_key"</code></pre>
+            <button class="icon-button" data-copy="#configure" aria-label="Copy configure command">
+              <i data-lucide="copy"></i>
+            </button>
+          </article>
+
+          <article class="step">
+            <div class="step-title">
+              <span>3</span>
+              <h3>Run a prompt</h3>
+            </div>
+            <pre id="run"><code>python main.py "Create a new GibsonAI project for an e-commerce store with products, customers, orders, and order items."</code></pre>
+            <button class="icon-button" data-copy="#run" aria-label="Copy run command">
+              <i data-lucide="copy"></i>
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <section class="section prompt-band">
+        <div>
+          <p class="eyebrow">Example prompt</p>
+          <h2>Describe the database you want.</h2>
+        </div>
+        <blockquote>
+          Create a database for a blog platform with users, posts, comments, tags, and post-tag
+          relationships. Include authentication fields, publish status, indexes, and timestamps.
+        </blockquote>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Built for GibsonAI database builders.</span>
+      <a href="https://github.com/tirth1263/database-mcp-agent">github.com/tirth1263/database-mcp-agent</a>
+    </footer>
+  </body>
+</html>

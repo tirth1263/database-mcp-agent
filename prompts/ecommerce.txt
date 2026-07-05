@@ -1,0 +1,9 @@
+Create a new GibsonAI project for an e-commerce store.
+
+The database should support:
+- products with categories, price, inventory, and publication status
+- customers with contact details
+- orders with line items
+- payments and shipments
+
+Please include primary keys, foreign keys, timestamps, useful indexes, and a concise summary of the schema decisions.
