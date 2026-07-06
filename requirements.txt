@@ -1,0 +1,4 @@
+agno
+mcp
+openai
+python-dotenv
